@@ -1,0 +1,13 @@
+{
+  "name": "rte-plugin-youtube",
+  "version": "0.1.0",
+  "description": "YouTube embed plugin for the CMS RichTextEditor",
+  "main": "src/index.ts",
+  "files": ["src"],
+  "keywords": ["rte-plugin", "rich-text-editor", "cms", "youtube", "embed", "plugin", "nextjs"],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
